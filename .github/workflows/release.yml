@@ -3,13 +3,13 @@ name: Release erstellen
 
 #Workflow wird gestartet... 
 #...bei manuellem Eingereifen (workflow_dispatch)
-#...ein Mal im Monat am ersten Tag um 00:00 Uhr UTC
+#...ein Mal pro Jahr am ersten Tag um 00:00 Uhr UTC
 
 on:
   workflow_dispatch:
   schedule:
-    # Job wird um 00:00 Uhr UTC am ersten Tag jedes dritten Monats gestartet
-    - cron: '0 0 1 */3 *'
+    # Job wird um 00:00 Uhr UTC am ersten Tag des Jahres gestartet
+    - cron: '0 0 1 1 *'
       
 
 jobs:
